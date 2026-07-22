@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /profile
+Disallow: /search
+Disallow: /requests
+Disallow: /sessions
+Disallow: /messages
+Disallow: /settings
+Disallow: /u/
